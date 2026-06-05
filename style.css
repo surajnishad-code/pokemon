@@ -1,0 +1,198 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body, html{
+    height: 100%;
+    width: 100%;
+}
+
+.main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    grid-template-rows: 18% 12% 45% 12.5% 12.5%;
+}
+
+#navbar{
+    background-color: white;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.serc{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 750px;
+
+}
+.cards{
+    background-color: rgb(139, 33, 33);
+}
+.point{
+    background-color: blue;
+}
+footer{
+    background-color: rgb(20, 246, 242);
+}
+.ham img{
+    height: 35px;
+}
+.light img{
+    height: 45px;
+}
+.logo img{
+    height: 200px;
+}
+.inp input{
+    padding: 10px 10px 10px 40px;
+    border: 1px solid black;
+    border-radius: 40px;
+    width: 300px;
+    background-image: url('https://tse4.mm.bing.net/th/id/OIP.b3LgbjytOXFP_mxuD6NfjgHaHv?r=0&w=880&h=920&rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 16px 16px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+#fil{
+    padding: 10px 10px 10px 10px;
+    border: 1px solid black;
+    border-radius: 30px;
+     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 25px;
+    padding: 20px 170px;
+    background-color: white;
+}
+.card{
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    display: grid;
+    grid-template-rows: 10% 65% 15% 10Px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.imm img{
+    height: 190px;
+    object-fit: cover;
+}
+.imm{
+    display: flex;
+    justify-content: center;
+}
+.nam{
+    display: flex;
+    align-items: center;
+    
+}
+.her img{
+    height: 20px;
+}
+.her{
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hh5 h5{
+    color: gray;
+}
+.nex img{
+    height: 20px;
+}
+.nex{
+      background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+    padding: 5px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.bot{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.grass{
+    padding: 8px;
+    display: flex;
+   align-items: center;
+    background-color: rgb(255, 255, 255);
+    border-radius: 9px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.grass img{
+    height: 20px;
+}
+
+.point{
+  
+    width: 80%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+     box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+     background-color: white;
+    position: relative;
+    left: 10%;
+}
+
+.grass1 img{
+    height: 25px;
+}
+
+.grass1{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    align-self: center;
+}
+.pow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.txt h5{
+    color: grey;
+}
+
+.footer {
+    text-align: center;
+    background-color: #f5f5f5;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    margin: 10px auto 0 auto; /* centers it */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.icon-box img{
+    height: 40px;
+}
